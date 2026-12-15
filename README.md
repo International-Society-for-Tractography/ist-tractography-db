@@ -53,6 +53,7 @@ This database was initialized based on:
 | Tractome            | Tractography analysis, dissimilarity representations, cluster-based segmentation | GUI               | Python tool for advanced tractography analysis using dissimilarity representations and clustering algorithms for fiber organization. | [Website](https://tractome.neuro.polymtl.ca/) | Custom   | Tractome Team      | GUI, tractography   |
 | Tracula             | Tool for tract reconstruction, and statistical analyses          | CLI               | Tool for dMRI and tractography within Freesurfer | [Website](https://surfer.nmr.mgh.harvard.edu/fswiki/Tracula) | GPL-2.0   | Freesurfer Team    | tractography, CLI   |
 | WMQL                | Tract segmentation based on ROIs and parcellations              | CLI               | No streamline reconstruction, only segmentation based on a specific nomenclature tied to a brain parcellation | [GitHub](https://github.com/LTS5/WMQL) | GPL-3.0   | LTS5               | segmentation, CLI   |
+| fscpy | Connectomics, post-tractography analysis, voxel-wise pathway analysis | Code Library | Python library for mapping functional connectivity onto structural pathways using tractography-derived connectomes or fiber orientation distributions. | [GitHub](https://github.com/vilsaira/fscpy) | GPL-3.0 | Viljami Sairanen | python, tractography, connectomics, fMRI, function-structure coupling |
 
 ## Diffusion MRI Processing Pipelines
 
